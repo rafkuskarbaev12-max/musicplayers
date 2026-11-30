@@ -1,1 +1,43 @@
-{"$schema":"https://schema.tauri.app/config/2","productName":"Snow Player","version":"0.1.0","identifier":"com.snowplayer.desktop","build":{"beforeDevCommand":"npm run dev","devUrl":"http://localhost:1420","frontendDist":"../dist"},"app":{"windows":[{"title":"Snow Player","width":1000,"height":680,"minWidth":760,"minHeight":520,"decorations":false,"resizable":true}],"security":{"assetProtocol":{"enable":true,"scope":["**"]},"csp":"default-src 'self'; img-src 'self' asset: http://asset.localhost data: blob:; media-src 'self' asset: http://asset.localhost data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src ipc: http://ipc.localhost"}},"bundle":{"active":true,"targets":["msi","nsis"],"category":"Music","shortDescription":"Зимний музыкальный плеер"},"plugins":{"dialog":{},"store":{},"global-shortcut":{},"fs":{"requireLiteralLeadingDot":false}}}
+{
+    "$schema":  "https://schema.tauri.app/config/2",
+    "productName":  "Snow Player",
+    "version":  "0.1.0",
+    "identifier":  "com.snowplayer.desktop",
+    "build":  {
+                  "beforeDevCommand":  "npm run dev",
+                  "devUrl":  "http://localhost:1420",
+                  "frontendDist":  "../dist"
+              },
+    "app":  {
+                "windows":  [
+                                {
+                                    "title":  "Snow Player",
+                                    "width":  1000,
+                                    "height":  680,
+                                    "minWidth":  560,
+                                    "minHeight":  400,
+                                    "decorations":  false,
+                                    "resizable":  true,
+                                    "transparent":  false
+                                }
+                            ],
+                "security":  {
+                                 "assetProtocol":  {
+                                                       "enable":  true,
+                                                       "scope":  [
+                                                                     "**"
+                                                                 ]
+                                                   },
+                                 "csp":  "default-src \u0027self\u0027; img-src \u0027self\u0027 asset: http://asset.localhost data: blob: https:; media-src \u0027self\u0027 asset: http://asset.localhost data: blob: https:; style-src \u0027self\u0027 \u0027unsafe-inline\u0027; script-src \u0027self\u0027; connect-src ipc: http://ipc.localhost https:"
+                             }
+            },
+    "bundle":  {
+                   "active":  true,
+                   "targets":  [
+                                   "msi",
+                                   "nsis"
+                               ],
+                   "category":  "Music",
+                   "shortDescription":  "Р вЂ”Р С‘Р СР Р…Р С‘Р в„– Р СРЎС“Р В·РЎвЂ№Р С”Р В°Р В»РЎРЉР Р…РЎвЂ№Р в„– Р С—Р В»Р ВµР ВµРЎР‚"
+               }
+}
